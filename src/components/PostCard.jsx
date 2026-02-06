@@ -14,7 +14,7 @@ export default function PostCard({ post }) {
         <p>Body : {post.body.slice(0, 60)}...</p>
 
         <Link to={`/item/${post.id}`} className="read-more">
-          Read More...
+          Read More ... 
         </Link>
       </div>
     </div>
