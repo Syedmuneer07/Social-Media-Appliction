@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { fetchPosts } from "../redux/actions";
-import PostCard from "../components/postCard";
+import PostCard from "../components/PostCard";
 
 export default function Home() {
   const dispatch = useDispatch();
